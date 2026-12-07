@@ -1,19 +1,58 @@
-# React + Vite
+# MODE
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Одностраничный лендинг по макету: шапка с навигацией, hero-блок с CSS-иллюстрацией и полоса из трёх карточек. Разделы переключаются через `react-router-dom`; все разделы, кроме главной, пустые.
 
-Currently, two official plugins are available:
+![Макет страницы](docs/layout.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Требования
 
-## React Compiler
+- Node.js 20+
+- npm
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Запуск
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+Dev-сервер открывается по адресу http://localhost:5173.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Команды
+
+| Команда | Назначение |
+|---|---|
+| `npm run dev` | запуск dev-сервера |
+| `npm run build` | production-сборка в `dist/` |
+| `npm run preview` | просмотр production-сборки |
+| `npm run lint` | проверка ESLint |
+| `npm test` | запуск тестов Vitest |
+
+## Структура проекта
+
+```text
+src/
+├─ main.jsx              точка входа с BrowserRouter
+├─ App.jsx               маршруты
+├─ layout/               общий каркас страницы: шапка и main
+├─ components/           шапка, hero, иллюстрация и карточка
+├─ pages/                главная страница и пустые заглушки разделов
+├─ data/                 список навигации и данные карточек
+├─ styles/               дизайн-токены и глобальные стили
+└─ test/                 настройка тестового окружения
+```
+
+## Как добавить раздел
+
+1. Добавить объект с `label` и `path` в `NAV_ITEMS` в `src/data/nav.js`.
+2. Добавить маршрут с тем же `path` в `src/App.jsx`.
+
+Список ссылок задаётся только в `NAV_ITEMS`, дублировать его в разметке не нужно.
+
+## Стек
+
+React 19, Vite 8, `react-router-dom` v7, обычные CSS-файлы с CSS-переменными. `react-router-dom` выбран для переключения разделов без перезагрузки страницы и поддержки прямых ссылок на маршруты.
+
+## Метрики
+
+Измеренные показатели сборки и Lighthouse находятся в `METRICS.md` (файл появится на шаге 9).
