@@ -1,9 +1,8 @@
 .hero-art {
   width: 100%;
-  min-width: 280px;
-  max-width: 410px;
+  max-width: 460px;
   aspect-ratio: 410 / 342;
-  padding: 38px;
+  padding: 34px 38px 82px;
   border-radius: var(--radius-lg);
   background: var(--color-surface);
   box-shadow: var(--shadow-card);
@@ -21,20 +20,21 @@
 .hero-art__circle {
   position: absolute;
   border-radius: 50%;
+  box-shadow: var(--shadow-card-small);
 }
 
 .hero-art__circle--peach {
-  top: 16%;
+  top: 17%;
   left: 36%;
-  width: 140px;
-  height: 140px;
+  width: 180px;
+  height: 180px;
   background: var(--color-accent-2);
 }
 
 .hero-art__circle--white {
-  right: 40px;
+  right: 38px;
   bottom: 35px;
-  width: 56px;
-  height: 56px;
+  width: 75px;
+  height: 75px;
   background: var(--color-surface);
 }

@@ -1,6 +1,6 @@
 .hero {
   display: grid;
-  grid-template-columns: 1fr minmax(280px, 410px);
+  grid-template-columns: 1fr minmax(280px, 460px);
   gap: 48px;
   align-items: center;
 }
