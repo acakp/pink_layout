@@ -1,0 +1,22 @@
+.feature-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 58px;
+  padding-inline: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.feature-card__id {
+  color: var(--color-accent);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.feature-card__title {
+  color: var(--color-text);
+  font-size: 13px;
+  font-weight: 600;
+}
