@@ -40,6 +40,7 @@
   border: 0;
   border-radius: var(--radius-sm);
   background: var(--color-accent);
+  box-shadow: var(--shadow-button);
   color: var(--color-surface);
   font-family: inherit;
   font-size: 13px;

@@ -44,6 +44,7 @@
   padding-inline: 18px;
   border-radius: var(--radius-sm);
   background: var(--color-accent);
+  box-shadow: var(--shadow-button);
   color: var(--color-surface);
   font-size: 13px;
   font-weight: 600;
