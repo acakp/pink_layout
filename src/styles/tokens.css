@@ -1,0 +1,19 @@
+:root {
+  --color-bg: #FFF1F0;
+  --color-surface: #FFFFFF;
+  --color-accent: #C13E4D;
+  --color-accent-2: #F4B6A6;
+  --color-text: #3B2024;
+  --color-muted: #8C6F73;
+  --color-border: #F5E1E2;
+
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 28px;
+  --radius-panel: 16px;
+
+  --shadow-card: 0 12px 30px rgba(193, 62, 77, 0.10);
+  --shadow-header: 0 2px 12px rgba(193, 62, 77, 0.08);
+
+  --font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
